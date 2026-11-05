@@ -1,0 +1,9 @@
+file	subject	n_channels	layout_sig	sci_median	cardiac_frac_median	pct_channels_flat_gt50	pct_channels_nan_gt50	pct_channels_saturated_gt5	log10_median_sd	z_sci_median	z_cardiac_frac_median	z_log10_median_sd
+sub-25117/nirs/sub-25117_task-unknown_nirs.snirf	25117	36	578e43bcd8e1	0.977326	0.0194446	0.0	0.0	0.0	-1.66998	0.19	-1.02	2.93
+sub-25118/nirs/sub-25118_task-unknown_nirs.snirf	25118	36	578e43bcd8e1	0.984845	0.0424037	44.44	0.0	0.0	-3.19306	0.34	1.02	-1.14
+sub-25119/nirs/sub-25119_task-unknown_nirs.snirf	25119	36	578e43bcd8e1	0.981342	0.0408316	0.0	0.0	0.0	-1.89779	0.27	0.88	2.32
+sub-25120/nirs/sub-25120_task-unknown_nirs.snirf	25120	36	578e43bcd8e1	0.955913	0.024584	0.0	0.0	0.0	-2.78761	-0.24	-0.57	-0.06
+sub-25127/nirs/sub-25127_task-unknown_nirs.snirf	25127	36	578e43bcd8e1	0.965824	0.0258903	0.0	0.0	0.0	-2.76976	-0.04	-0.45	-0.01
+sub-25140/nirs/sub-25140_task-unknown_nirs.snirf	25140	36	578e43bcd8e1	0.970308	0.0314973	0.0	0.0	0.0	-2.34029	0.04	0.05	1.14
+sub-25262/nirs/sub-25262_task-unknown_nirs.snirf	25262	36	578e43bcd8e1	0.954491	0.0303383	0.0	0.0	0.0	-2.76299	-0.27	-0.05	0.01
+sub-25264/nirs/sub-25264_task-unknown_nirs.snirf	25264	36	578e43bcd8e1	0.943912	0.0397014	0.0	0.0	0.0	-2.84557	-0.48	0.78	-0.21

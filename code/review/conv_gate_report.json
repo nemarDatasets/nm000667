@@ -1,0 +1,46 @@
+{
+ "id": "osf_vsb8h",
+ "cid": "osf:vsb8h",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 241,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 168,
+   "warning:JSON_KEY_RECOMMENDED": 73
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 8,
+  "ok": 8,
+  "data_exact": 8,
+  "n_times_ok": 8,
+  "time_equal": 8,
+  "mne_ok": 8
+ },
+ "events": {
+  "expected": 480,
+  "tsv": 480,
+  "src_stim_rows": 480,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0
+ },
+ "warnings": [
+  "task label unknown"
+ ],
+ "privacy": {
+  "n_files": 54,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 54,
+ "bytes": 252982494,
+ "subjects": 8,
+ "hours": 9.914,
+ "verdict": "GATE_OK",
+ "reasons": []
+}
