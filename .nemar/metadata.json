@@ -1,18 +1,37 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS hackathon recordings (Hannah and Liberto 2026)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from a podcast listening experiment, collected by Hannah and Di Liberto. The dataset has 8 participants and about 9.9 hours of continuous-wave recordings at 760 and 850 nm, stored as raw intensity in SNIRF format and organized according to BIDS-NIRS. Event markers and a flat 2-D optode layout are included.",
+  "methods_description": "Continuous-wave fNIRS was recorded at two wavelengths (760 and 850 nm) during a podcast listening experiment. Raw intensity data were converted from SNIRF to BIDS-NIRS without filtering, resampling or rescaling. The source probe layout is a flat 2-D arrangement.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Jaimy Hannah": {},
     "Giovanni M. Di Liberto": {}
   },
-  "title": "fNIRS Hackathon Data",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "nirs"
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "speech listening"
+    },
+    {
+      "term": "podcast"
+    },
+    {
+      "term": "SNIRF"
+    },
+    {
+      "term": "BIDS-NIRS"
+    }
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "related_identifiers": [
     {
       "identifier": "https://github.com/nemarDatasets/nm000667",
@@ -25,37 +44,24 @@
       "relation_type": "IsDescribedBy"
     }
   ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
   "sizes": [
-    "241 MB (9 files)"
+    "764 MB (28 files)"
   ],
   "formats": [
     ".json",
+    ".mat",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from a podcast listening experiment, collected from 8 participants for roughly 9.9 hours in total. Data were acquired with continuous-wave raw intensity at 760 and 850 nm and are provided in SNIRF format organized according to BIDS-NIRS. Event markers (480 in total) and a 2-D probe layout are included.",
-  "methods_description": "Continuous-wave fNIRS recorded at wavelengths of 760 and 850 nm (raw CW intensity, SNIRF dataType 1) with a flat 2-D optode layout. Original SNIRF files were copied unchanged except for metadata tags, with no filtering, resampling or cropping applied.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "podcast listening"
-    },
-    {
-      "term": "speech perception"
-    },
-    {
-      "term": "SNIRF"
-    },
-    {
-      "term": "BIDS-NIRS"
-    }
-  ],
-  "source_hash": "0a96584d2deeb4fb75697181c1dffd626464728e6e954edf9ec74f5375ae8d00"
+  "source_hash": "fb5715b12651f7adc4cb497b935a7599e071b9a1027e74307a32adaeaea6c5c2"
 }
