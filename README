@@ -56,3 +56,18 @@ Data from the fNIRS podcast listening experiment in CND
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
+
+## Paper and verification
+
+- Repository record: https://api.osf.io/v2/nodes/vsb8h/
+- Association with this dataset: no-paper (data statement: OSF vsb8h 'fNIRS Hackathon Data': podcast-listening fNIRS experiment (CND format), README by Jaimy Hannah, paper 'Wilroth et al. 2026, submitted [...]; N: not stated (dataSub1 ... dataSubN) / deposit 8 sub-* folders, 8 snirf; task: listening to podcast dialogue clips, 28 trials of about 2 min / deposit TaskName unknown; device: 16 channels including 2 short-separation channels; CND copies saved at 25 Hz / deposit snirf at 100 Hz; 10 sources, 8 detectors, 18 pairs; 760/850; shor [...]; authors: Wilroth, Sotero, Tafakkor, Mesquita, Ip, Lau, Hannah & Di Liberto (2026, submitted) / deposit Authors: Jaimy Hannah; Giovanni M. Di Liberto).
+- Checked against this deposit at commit 12ca29157e9b (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- No copy of the repository record in this deposit: the licence of the available copy (repository metadata) does not allow redistribution; citation and short quotes only.
+- Agrees (0): none of the checked facts.
+- Filled in from the repository record (0): no BIDS metadata field.
+- Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (2): device.short_separation (yes); device.n_short (2).
+- Disagrees (1): placement.n_channels: deposit 18, repository record 14. The data were kept; see Known issues.
+
+## Known issues
+
+- Paper/report check, placement.n_channels: the repository record states 14 (attached document PodcastListeningfNIRS/README_fNIRS.txt > README_fNIRS.txt, paragraph 14); the deposited data show 18 (match note: 16 channels in total including 2 short-separation channels; deposit files have 18 source-detector pairs). The data were kept as released (raw data are the reference).
