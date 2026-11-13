@@ -1,3 +1,6 @@
+1.0.3
+  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+
 1.0.2
   - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 12ca29157e9b; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
   - No copy of the repository record added: the licence of the available copy (repository metadata) does not allow redistribution; citation and short quotes only.
