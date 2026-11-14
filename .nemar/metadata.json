@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS hackathon recordings (Hannah and Liberto 2026)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from a podcast listening experiment, collected by Hannah and Di Liberto. The dataset has 8 participants and about 9.9 hours of continuous-wave recordings at 760 and 850 nm, stored as raw intensity in SNIRF format and organized according to BIDS-NIRS. Event markers and a flat 2-D optode layout are included.",
-  "methods_description": "Continuous-wave fNIRS was recorded at two wavelengths (760 and 850 nm) during a podcast listening experiment. Raw intensity data were converted from SNIRF to BIDS-NIRS without filtering, resampling or rescaling. The source probe layout is a flat 2-D arrangement.",
+  "title": "fNIRS with motion during listening to podcast dialogue clips, hackathon recordings (Hannah and Di Liberto 2026)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight participants who listened to podcast dialogue clips while moving, collected during a hackathon. The data are continuous-wave intensity recordings at 760 and 850 nm, stored as SNIRF and converted to BIDS-NIRS, with 480 stimulus events across runs. The release originates from an OSF deposit in CND format and totals about 9.9 hours of recording.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 10 sources and 8 detectors (18 source-detector pairs, including short-separation channels) while participants listened to podcast dialogue clips. The original release has 28 trials of about 2 min per participant. SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,10 +26,10 @@
       "term": "podcast"
     },
     {
-      "term": "SNIRF"
+      "term": "motion artifacts"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -63,5 +63,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "fb5715b12651f7adc4cb497b935a7599e071b9a1027e74307a32adaeaea6c5c2"
+  "source_hash": "c1395356b54abc9f291eadbd8c9f54e188d264028f900baa6edf322d05787a61"
 }
