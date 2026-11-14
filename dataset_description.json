@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS hackathon recordings (Hannah and Liberto 2026)",
+  "Name": "fNIRS with motion during listening to podcast dialogue clips, hackathon recordings (Hannah and Di Liberto 2026)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -14,7 +14,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "4efc8a880f",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000667/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],
