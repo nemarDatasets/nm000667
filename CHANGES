@@ -1,3 +1,6 @@
+1.0.5
+  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+
 1.0.4
   - Name changed to "fNIRS with motion during listening to podcast dialogue clips, hackathon recordings (Hannah and Di Liberto 2026)" (was "fNIRS hackathon recordings (Hannah and Liberto 2026)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
