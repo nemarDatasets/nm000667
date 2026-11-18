@@ -23,5 +23,6 @@
       "URL": "https://osf.io/vsb8h"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "Version": "1.0.8"
 }
