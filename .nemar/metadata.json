@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS with motion during listening to podcast dialogue clips, hackathon recordings (Hannah and Di Liberto 2026)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight participants listening to podcast dialogue clips, collected during a hackathon and originally shared in the CND format. Data are continuous-wave intensity recordings at 760 and 850 nm, including short-separation channels, and are converted to BIDS-NIRS (SNIRF) with event markers for each run. The dataset supports work on auditory and speech listening with fNIRS in the presence of motion.",
-  "methods_description": "Podcast dialogue listening task with about 28 trials of roughly 2 minutes each. Continuous-wave fNIRS was recorded with 10 sources and 8 detectors (18 source-detector pairs, including 2 short-separation channels) at 760 and 850 nm, with SNIRF files sampled at 100 Hz. Conversion to BIDS kept the signals unchanged.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from eight participants who listened to podcast dialogue clips while moving, collected during a hackathon. The recordings are continuous-wave raw intensity data at 760 and 850 nm in SNIRF format, converted to BIDS-NIRS from a public OSF release. Event markers for the listening and rest periods are included for each run.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 10 sources and 8 detectors (18 source-detector pairs, including short-separation channels). Participants listened to podcast dialogue clips in about 28 trials of roughly 2 minutes each. Source SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,10 +23,10 @@
       "term": "speech listening"
     },
     {
-      "term": "podcast"
+      "term": "podcast dialogue"
     },
     {
-      "term": "motion artifacts"
+      "term": "motion"
     },
     {
       "term": "short-separation channels"
@@ -63,5 +63,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "ef71461270fd201cf207071c0859addca9560bf0813810d80e3c1e6012586cfa"
+  "source_hash": "23ed312d08618a6e99e0dd6185ca77b63fdea0cbb885f8895191e5f36c51d1cf"
 }
