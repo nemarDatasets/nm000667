@@ -1,33 +1,56 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "fNIRS Hackathon Data: Podcast Listening Experiment Data",
-  "description": "This dataset contains continuous-wave fNIRS recordings from eight participants who listened to podcast dialogue clips during a hackathon experiment, with motion present during the recordings. Data were acquired at two wavelengths (760 and 850 nm) with a 10-source, 8-detector layout that includes short-separation channels. This copy was converted to BIDS-NIRS (SNIRF) from the public OSF release, with annotated events for each run.",
-  "methods_description": "Raw continuous-wave fNIRS intensity was recorded at 760 and 850 nm with 10 sources and 8 detectors (18 source-detector pairs, including 2 short-separation channels). Participants listened to podcast dialogue clips in about 28 trials of roughly 2 minutes each. Original SNIRF files were recorded at 100 Hz and converted to BIDS without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight participants listening to podcast dialogue clips, collected during a hackathon and originally released in the CND format. The data are continuous-wave intensity recordings at 760 and 850 nm, including short-separation channels, and were converted to BIDS-NIRS (SNIRF). The dataset supports investigation of neural speech processing, such as temporal response function analysis, with fNIRS.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 10 sources and 8 detectors (18 source-detector pairs, including short-separation channels) while participants listened to about 28 trials of roughly 2 minutes of podcast dialogue. SNIRF files were recorded at 100 Hz and converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Jaimy Hannah": {},
-    "Giovanni M. Di Liberto": {}
+    "Jaimy Hannah": {
+      "orcid": "0000-0003-4231-4086",
+      "affiliations": [
+        {
+          "name": "School of Computer Science and Statistics, University of Dublin, Trinity College, Dublin 2, Ireland; ADAPT Centre"
+        },
+        {
+          "name": "Trinity College Institute of Neuroscience and Trinity Centre for Biomedical Engineering, University of Dublin, Trinity College, Dublin 2, Ireland"
+        }
+      ]
+    },
+    "Giovanni M. Di Liberto": {
+      "orcid": "0000-0002-7361-0980",
+      "affiliations": [
+        {
+          "name": "Department of Hearing and Speech Sciences, University of Washington, Seattle, WA, USA"
+        },
+        {
+          "name": "Trinity College Institute of Neuroscience and Trinity Centre for Biomedical Engineering, University of Dublin, Trinity College, Dublin 2, Ireland"
+        }
+      ]
+    }
   },
   "keywords": [
     {
       "term": "fNIRS"
     },
     {
-      "term": "Near-Infrared Spectroscopy"
+      "term": "speech processing"
     },
     {
-      "term": "speech listening"
+      "term": "podcast listening"
     },
     {
-      "term": "podcast"
+      "term": "temporal response function"
     },
     {
-      "term": "motion artifacts"
+      "term": "auditory perception"
     },
     {
       "term": "short-separation channels"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -39,6 +62,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm000667",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.64898/2026.03.20.713212",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -62,5 +90,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "6255830c73fa05795e188ec7f1e805a5d44025eab5b7a6f6e0caaab4a2b7a545"
+  "source_hash": "0bfc0188d383122eefedb8acd2593b9b824dff2930fce62c5f2d4fd0221a3218"
 }
