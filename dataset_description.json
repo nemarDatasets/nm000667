@@ -8,7 +8,8 @@
     "Giovanni M. Di Liberto"
   ],
   "ReferencesAndLinks": [
-    "https://osf.io/vsb8h"
+    "https://osf.io/vsb8h",
+    "https://doi.org/10.64898/2026.03.20.713212"
   ],
   "GeneratedBy": [
     {
@@ -24,5 +25,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.9"
+  "Version": "1.0.9",
+  "EthicsApprovals": [
+    "School of Computer Science and Statistics Research Ethics Committee at the University of Dublin, Trinity College"
+  ]
 }
