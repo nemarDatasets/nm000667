@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "fNIRS Hackathon Data: Podcast Listening Experiment Data",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight participants listening to podcast dialogue clips, collected during a hackathon and originally released in the CND format. The data are continuous-wave intensity recordings at 760 and 850 nm, including short-separation channels, and were converted to BIDS-NIRS (SNIRF). The dataset supports investigation of neural speech processing, such as temporal response function analysis, with fNIRS.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 10 sources and 8 detectors (18 source-detector pairs, including short-separation channels) while participants listened to about 28 trials of roughly 2 minutes of podcast dialogue. SNIRF files were recorded at 100 Hz and converted to BIDS without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight participants listening to podcast dialogue clips, with continuous-wave data at 760 and 850 nm and short-separation channels. The data were converted to BIDS-NIRS in SNIRF format from a public OSF release and include event markers for each run. The dataset accompanies Wilroth et al. (2026), 'Investigating neural speech processing with functional near infrared spectroscopy: considerations for temporal response functions', and supports research on neural speech processing and temporal response function analysis with fNIRS. Note: the deposited SNIRF files contain 18 source-detector pairs, whereas the source repository README states 14 channels; the data are kept as released.",
+  "methods_description": "Participants listened to podcast dialogue clips (about 28 trials of roughly 2 minutes each) while continuous-wave fNIRS was recorded at 760 and 850 nm with 10 sources and 8 detectors, including short-separation channels. Raw SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,22 +35,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "speech processing"
+      "term": "near-infrared spectroscopy"
     },
     {
-      "term": "podcast listening"
+      "term": "speech listening"
+    },
+    {
+      "term": "podcast"
     },
     {
       "term": "temporal response function"
     },
     {
-      "term": "auditory perception"
-    },
-    {
       "term": "short-separation channels"
-    },
-    {
-      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -90,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0bfc0188d383122eefedb8acd2593b9b824dff2930fce62c5f2d4fd0221a3218"
+  "source_hash": "d9b7b317311c2a389a5dd4555fb3606061a12f3548db02b2a1993f50618c3763"
 }
