@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "fNIRS Hackathon Data: Podcast Listening Experiment Data",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight participants listening to podcast dialogue clips, with continuous-wave data at 760 and 850 nm and short-separation channels. The data were converted to BIDS-NIRS in SNIRF format from a public OSF release and include event markers for each run. The dataset accompanies Wilroth et al. (2026), 'Investigating neural speech processing with functional near infrared spectroscopy: considerations for temporal response functions', and supports research on neural speech processing and temporal response function analysis with fNIRS. Note: the deposited SNIRF files contain 18 source-detector pairs, whereas the source repository README states 14 channels; the data are kept as released.",
-  "methods_description": "Participants listened to podcast dialogue clips (about 28 trials of roughly 2 minutes each) while continuous-wave fNIRS was recorded at 760 and 850 nm with 10 sources and 8 detectors, including short-separation channels. Raw SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from a podcast listening experiment, shared as part of an fNIRS hackathon. Eight participants listened to about 2-minute podcast dialogue clips (28 trials) while continuous-wave fNIRS was recorded at 760 and 850 nm, with short-separation channels included. The data are provided in BIDS-NIRS format with SNIRF files, converted from the original public OSF release.",
+  "methods_description": "Continuous-wave fNIRS recorded at 760 and 850 nm with 10 sources and 8 detectors (18 source-detector pairs, including 2 short-separation channels) while participants listened to podcast dialogue clips of about 2 minutes. Raw SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -87,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "d9b7b317311c2a389a5dd4555fb3606061a12f3548db02b2a1993f50618c3763"
+  "source_hash": "a6b1338fdcaf818855ad20d2a584fb75baf296970aa88055b223208b6f94ab12"
 }
