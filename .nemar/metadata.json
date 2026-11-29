@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "fNIRS Hackathon Data: Podcast Listening Experiment Data",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight participants listening to podcast dialogue clips, released as part of an fNIRS hackathon. The data are continuous-wave raw intensity recordings at 760 and 850 nm, stored in SNIRF format and organised according to BIDS-NIRS. Recordings total about 9.9 hours and include short-separation channels and stimulus event markers.",
-  "methods_description": "Participants listened to podcast dialogue clips (about 28 trials of roughly 2 minutes each) while continuous-wave fNIRS was recorded at 760 and 850 nm with 10 sources and 8 detectors (18 source-detector pairs in the deposited SNIRF files, including short-separation channels). Note: the source documentation states 14 or 16 channels (including 2 short-separation channels); the deposited data were kept as released. Original SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight participants listening to podcast dialogue clips, released as part of an fNIRS hackathon. The data are continuous-wave recordings at 760 and 850 nm in SNIRF format, converted to BIDS-NIRS. They include short-separation channels and are about 9.9 hours in total. The dataset supports research on neural speech processing, such as temporal response function analysis.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 10 sources and 8 detectors (18 source-detector pairs, including short-separation channels) while participants listened to approximately 2-minute podcast dialogue clips. The original SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,8 +35,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
+      "term": "Near-Infrared Spectroscopy"
     },
     {
       "term": "speech listening"
@@ -49,6 +48,18 @@
     },
     {
       "term": "short-separation channels"
+    },
+    {
+      "term": "neural speech processing"
+    },
+    {
+      "term": "continuous-wave fNIRS"
+    },
+    {
+      "term": "hackathon"
+    },
+    {
+      "term": "naturalistic listening"
     }
   ],
   "related_identifiers": [
