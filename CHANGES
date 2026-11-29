@@ -1,3 +1,9 @@
+1.0.11 2026-11-29
+  - SNIRF metadata scrubbed in 16 BIDS recording(s): MeasurementDate set to 1 January of the recording year (16 tag(s) over tree and archives). Signal data unchanged.
+  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png).
+  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
+  - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
+
 1.0.10 2026-11-29
   - 2026-11-21: Name set to "fNIRS Hackathon Data: Podcast Listening Experiment Data" (it was "fNIRS with motion during listening to podcast dialogue clips, hackathon recordings (Hannah and Di Liberto 2026)").
   - 2026-11-21: ReferencesAndLinks: added https://doi.org/10.64898/2026.03.20.713212.
