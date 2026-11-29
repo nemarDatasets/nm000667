@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "fNIRS Hackathon Data: Podcast Listening Experiment Data",
-  "description": "Continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from eight participants listening to podcast dialogue clips, released as part of an fNIRS hackathon. The data were converted from the original OSF release to BIDS-NIRS (SNIRF format) with 760 and 850 nm wavelengths and a 2-D probe layout. The dataset supports research on neural speech processing and temporal response function analysis with fNIRS.",
-  "methods_description": "Raw continuous-wave fNIRS intensity was recorded at 760 and 850 nm using 10 sources and 8 detectors (18 source-detector pairs, including short-separation channels) while participants listened to roughly 2-minute podcast clips. The SNIRF files were converted to BIDS without filtering, resampling, or cropping, and the output was verified by re-reading the files.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight participants listening to podcast dialogue clips, released as part of an fNIRS hackathon. The data are continuous-wave raw intensity recordings at 760 and 850 nm, stored in SNIRF format and organised according to BIDS-NIRS. Recordings total about 9.9 hours and include short-separation channels and stimulus event markers.",
+  "methods_description": "Participants listened to podcast dialogue clips (about 28 trials of roughly 2 minutes each) while continuous-wave fNIRS was recorded at 760 and 850 nm with 10 sources and 8 detectors (18 source-detector pairs in the deposited SNIRF files, including short-separation channels). Note: the source documentation states 14 or 16 channels (including 2 short-separation channels); the deposited data were kept as released. Original SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,8 +36,7 @@
     },
     {
       "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "subject_scheme": "MeSH"
     },
     {
       "term": "speech listening"
@@ -49,7 +48,7 @@
       "term": "temporal response function"
     },
     {
-      "term": "SNIRF"
+      "term": "short-separation channels"
     }
   ],
   "related_identifiers": [
@@ -75,7 +74,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.16 GB (42 files)"
+    "1.22 GB (44 files)"
   ],
   "formats": [
     ".json",
