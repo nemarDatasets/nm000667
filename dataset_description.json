@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS Hackathon Data: Podcast Listening Experiment Data",
+  "Name": "fNIRS Hackathon Data",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -24,8 +24,8 @@
       "URL": "https://osf.io/vsb8h"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.11",
+  "HowToAcknowledge": "Please cite Jaimy Hannah, Giovanni M. Di Liberto. \"fNIRS Hackathon Data\". https://osf.io/vsb8h, and this NEMAR deposit.",
+  "Version": "1.0.12",
   "EthicsApprovals": [
     "School of Computer Science and Statistics Research Ethics Committee at the University of Dublin, Trinity College (application code 4739)"
   ]

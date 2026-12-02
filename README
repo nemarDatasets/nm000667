@@ -1,10 +1,15 @@
-# fNIRS Hackathon Data: Podcast Listening Experiment Data
+# fNIRS Hackathon Data
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
 Data from the fNIRS podcast listening experiment in CND
+
+
+## Citation and contact
+
+Jaimy Hannah, Giovanni M. Di Liberto. "fNIRS Hackathon Data". https://osf.io/vsb8h. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -13,6 +18,17 @@ Data from the fNIRS podcast listening experiment in CND
 - Creators (repository metadata): Jaimy Hannah; Giovanni M. Di Liberto
 - Publication year: 2026
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: School of Computer Science and Statistics Research Ethics Committee at the University of Dublin, Trinity College (application code 4739).
+
+
+## At a glance
+
+- 8 participant(s); 16 SNIRF recording(s); task(s): unknown; sampling 100.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
