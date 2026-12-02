@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
-  "title": "fNIRS Hackathon Data: Podcast Listening Experiment Data",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from eight participants listening to podcast dialogue clips, released as part of an fNIRS hackathon. The data are continuous-wave recordings at 760 and 850 nm in SNIRF format, converted to BIDS-NIRS. They include short-separation channels and are about 9.9 hours in total. The dataset supports research on neural speech processing, such as temporal response function analysis.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 10 sources and 8 detectors (18 source-detector pairs, including short-separation channels) while participants listened to approximately 2-minute podcast dialogue clips. The original SNIRF files were converted to BIDS-NIRS without filtering or resampling.",
+  "title": "fNIRS Hackathon Data",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 8 participants who listened to podcast dialogue clips. Data were acquired as continuous-wave intensity at 760 and 850 nm and sampled at 100 Hz. The data include short-separation channels and are provided in BIDS-NIRS format (SNIRF), converted from the original public OSF release.",
+  "methods_description": "Participants listened to podcast dialogue clips (about 28 trials of roughly 2 minutes each) while continuous-wave fNIRS was recorded with 10 sources and 8 detectors (18 source-detector pairs, including short-separation channels) at 760 and 850 nm. The original release was converted to BIDS-NIRS with signals left unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,7 +35,9 @@
       "term": "fNIRS"
     },
     {
-      "term": "Near-Infrared Spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "speech listening"
@@ -44,22 +46,10 @@
       "term": "podcast"
     },
     {
-      "term": "temporal response function"
-    },
-    {
       "term": "short-separation channels"
     },
     {
-      "term": "neural speech processing"
-    },
-    {
-      "term": "continuous-wave fNIRS"
-    },
-    {
-      "term": "hackathon"
-    },
-    {
-      "term": "naturalistic listening"
+      "term": "temporal response function"
     }
   ],
   "related_identifiers": [
@@ -98,5 +88,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "dd23b254ae706688fe906a8213601da3dc336593026adcdd2a43f6928656e855"
+  "source_hash": "47e7d15d616bea65fe9020b37701f9c33b7a55032e12ce814dfa17185f9dc1da"
 }
