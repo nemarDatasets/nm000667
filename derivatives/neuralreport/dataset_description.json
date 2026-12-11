@@ -1,0 +1,5 @@
+{
+  "Name": "NeuralReport QC: fNIRS Hackathon Data",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative"
+}

@@ -1,3 +1,6 @@
+1.0.13  2026-12-11
+  - Ensure .gitattributes, LICENSE, and regular-Git NeuralReport QC summary.
+
 1.0.12 2026-12-02
   - Enrichment: Name 'fNIRS Hackathon Data: Podcast Listening Experiment Data' -> author title.
   - Enrichment: HowToAcknowledge citation.
