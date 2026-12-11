@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "fNIRS Hackathon Data",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 8 participants who listened to podcast dialogue clips. Data were acquired as continuous-wave intensity at 760 and 850 nm and sampled at 100 Hz. The data include short-separation channels and are provided in BIDS-NIRS format (SNIRF), converted from the original public OSF release.",
-  "methods_description": "Participants listened to podcast dialogue clips (about 28 trials of roughly 2 minutes each) while continuous-wave fNIRS was recorded with 10 sources and 8 detectors (18 source-detector pairs, including short-separation channels) at 760 and 850 nm. The original release was converted to BIDS-NIRS with signals left unchanged.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from a podcast listening experiment in which 8 participants listened to dialogue clips. Continuous-wave data were acquired at 760 and 850 nm with short-separation channels and are provided in BIDS-NIRS (SNIRF) format. The data are a signal-identical BIDS conversion of a public OSF release prepared for the fNIRS hackathon (CND format). The repository record describes 14 channels, while the deposited files contain 18 source-detector pairs; the data were kept as released.",
+  "methods_description": "Continuous-wave fNIRS recorded at 100 Hz with 10 sources and 8 detectors (760/850 nm), including 2 short-separation channels, while participants listened to roughly 2-minute podcast dialogue clips (about 28 trials). Raw SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,16 +40,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "speech listening"
+      "term": "speech processing"
     },
     {
-      "term": "podcast"
-    },
-    {
-      "term": "short-separation channels"
+      "term": "podcast listening"
     },
     {
       "term": "temporal response function"
+    },
+    {
+      "term": "short-separation channels"
     }
   ],
   "related_identifiers": [
@@ -78,6 +78,7 @@
     "1.22 GB (44 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".mat",
     ".md",
@@ -88,5 +89,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "47e7d15d616bea65fe9020b37701f9c33b7a55032e12ce814dfa17185f9dc1da"
+  "source_hash": "1dc6650cc50b722eb84dfea011bb2fdef47aefb5ba88506d47c37b7a56073a89"
 }
