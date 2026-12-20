@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "fNIRS Hackathon Data (osf:vsb8h)",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset from a podcast-listening experiment in which 8 participants listened to dialogue clips (about 2 minutes each). Continuous-wave recordings at 760 and 850 nm were sampled at 100 Hz and include short-separation channels. The data were converted to BIDS-NIRS (SNIRF) from the public OSF release and are intended for studying neural speech processing, for example with temporal response functions.",
-  "methods_description": "Continuous-wave fNIRS recordings with 10 sources and 8 detectors (18 source-detector pairs, including short-separation channels) at wavelengths of 760 and 850 nm, sampled at 100 Hz. Participants listened to about 28 podcast dialogue clips of roughly 2 minutes each. Original SNIRF files were copied to BIDS-NIRS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 8 participants listening to podcast dialogue clips. Data were acquired with continuous-wave measurements at 760 and 850 nm, sampled at 100 Hz, and include short-separation channels. The release is a BIDS-NIRS (SNIRF) conversion of the OSF fNIRS Hackathon data, originally in CND format, and is intended for studying neural speech processing.",
+  "methods_description": "Continuous-wave fNIRS (760 and 850 nm) was recorded at 100 Hz with 10 sources and 8 detectors, including short-separation channels, while participants listened to roughly 2-minute podcast dialogue clips over about 28 trials. Files were converted to BIDS-NIRS in SNIRF format without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,21 +35,22 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
     },
     {
-      "term": "speech perception"
+      "term": "speech processing"
     },
     {
       "term": "podcast listening"
     },
     {
+      "term": "short-separation channels"
+    },
+    {
       "term": "temporal response function"
     },
     {
-      "term": "SNIRF"
+      "term": "naturalistic speech"
     }
   ],
   "related_identifiers": [
@@ -87,5 +88,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "8969400a2be831d08c9495e7206efaab0da75c6fcbcf73bf6e4b3b4f827cb50d"
+  "source_hash": "475ed72bb1abdf2eb8d53eb038b6a8b77b17deb6ce7184aa36df508395a14598"
 }
