@@ -11,8 +11,8 @@
 
 1.0.11 2026-11-29
   - SNIRF metadata scrubbed in 16 BIDS recording(s): MeasurementDate set to 1 January of the recording year (16 tag(s) over tree and archives). Signal data unchanged.
-  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): code/qc/ (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png).
-  - The QC plots in code/qc/ can be regenerated with the conversion code; the QC summary in the README is unchanged.
+  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): conversion pipeline (3: channels_distribution.png, channels_quality.png, channels_sd_heatmap.png).
+  - The QC plots in conversion pipeline can be regenerated with the conversion code; the QC summary in the README is unchanged.
   - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
 
 1.0.10 2026-11-29
@@ -39,7 +39,7 @@
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
 1.0.5 2026-11-14
-  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+  - conversion pipeline moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
 
 1.0.4 2026-11-14
   - Name changed to "fNIRS with motion during listening to podcast dialogue clips, hackathon recordings (Hannah and Di Liberto 2026)" (was "fNIRS hackathon recordings (Hannah and Liberto 2026)"); README title updated to match
@@ -49,15 +49,15 @@
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
 1.0.2 2026-11-09
-  - Paper/report match: code/paper_match/ (match.json: the match made against commit 12ca29157e9b; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+  - Paper/report match: conversion pipeline (match.json: the match made against commit 12ca29157e9b; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
   - No copy of the repository record added: the licence of the available copy (repository metadata) does not allow redistribution; citation and short quotes only.
   - README Known issues: 1 disagreement(s) between the repository record and the data recorded; the data were kept.
 
 1.0.1 2026-11-05
   - sourcedata/ added: the original release files exactly as downloaded (19 files, 548,236,128 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 4efc8a880f, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
+  - conversion pipeline added: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
+  - conversion pipeline added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python conversion pipeline --config conversion pipeline`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
   - Name changed to "fNIRS hackathon recordings (Hannah and Liberto 2026)" (was "fNIRS Hackathon Data").
 
 1.0.0 2026-11-05
