@@ -22,7 +22,6 @@ Jaimy Hannah, Giovanni M. Di Liberto. "fNIRS Hackathon Data". https://osf.io/vsb
 
 ## Licence and ethics status (2026-12-01)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
 - Ethics approvals recorded in dataset_description.json: School of Computer Science and Statistics Research Ethics Committee at the University of Dublin, Trinity College (application code 4739).
 
 
@@ -69,8 +68,6 @@ Jaimy Hannah, Giovanni M. Di Liberto. "fNIRS Hackathon Data". https://osf.io/vsb
 
 - sourcedata/osf_vsb8h/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
 
 ## Paper and verification
 
@@ -86,3 +83,7 @@ Jaimy Hannah, Giovanni M. Di Liberto. "fNIRS Hackathon Data". https://osf.io/vsb
 ## Known issues
 
 - Paper/report check, placement.n_channels: the repository record states 14 (attached document PodcastListeningfNIRS/README_fNIRS.txt > README_fNIRS.txt, paragraph 14); the deposited data show 18 (match note: 16 channels in total including 2 short-separation channels; deposit files have 18 source-detector pairs). The data were kept as released (raw data are the reference).
+
+## Channel Count
+- 36 channels per recording.
+
