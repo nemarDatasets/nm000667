@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "fNIRS Hackathon Data (osf:vsb8h)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 8 participants listening to podcast dialogue clips. Data were acquired with continuous-wave measurements at 760 and 850 nm, sampled at 100 Hz, and include short-separation channels. The release is a BIDS-NIRS (SNIRF) conversion of the OSF fNIRS Hackathon data, originally in CND format, and is intended for studying neural speech processing.",
-  "methods_description": "Continuous-wave fNIRS (760 and 850 nm) was recorded at 100 Hz with 10 sources and 8 detectors, including short-separation channels, while participants listened to roughly 2-minute podcast dialogue clips over about 28 trials. Files were converted to BIDS-NIRS in SNIRF format without filtering or resampling.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset recorded while participants listened to podcast dialogue clips. It comprises raw continuous-wave recordings from 8 participants at 760 and 850 nm, sampled at 100 Hz, and includes short-separation channels. The data were converted to BIDS-NIRS (SNIRF format) from the original OSF release in Neural Decoding (CND) format.",
+  "methods_description": "Continuous-wave fNIRS recorded at 760 and 850 nm with 10 sources and 8 detectors, including short-separation channels, sampled at 100 Hz. Participants listened to podcast dialogue clips in about 28 trials of roughly 2 minutes each, with rest periods between trials.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,7 +35,9 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "speech processing"
@@ -44,13 +46,10 @@
       "term": "podcast listening"
     },
     {
-      "term": "short-separation channels"
-    },
-    {
       "term": "temporal response function"
     },
     {
-      "term": "naturalistic speech"
+      "term": "auditory perception"
     }
   ],
   "related_identifiers": [
@@ -88,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "475ed72bb1abdf2eb8d53eb038b6a8b77b17deb6ce7184aa36df508395a14598"
+  "source_hash": "02b4b03af43fa79760ebc34241d8a954516640b1a701f4ebbd98e7c64b03aa0c"
 }
