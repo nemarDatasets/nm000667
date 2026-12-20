@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS Hackathon Data",
+  "Name": "fNIRS Hackathon Data (osf:vsb8h)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -15,13 +15,13 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "4efc8a880f",
-      "CodeURL": "https://github.com/nemarDatasets/nm000667/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
   "SourceDatasets": [
     {
-      "URL": "https://osf.io/vsb8h"
+      "URL": "https://osf.io/vsb8h",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite Jaimy Hannah, Giovanni M. Di Liberto. \"fNIRS Hackathon Data\". https://osf.io/vsb8h, and this NEMAR deposit.",
