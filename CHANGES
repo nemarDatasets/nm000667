@@ -1,3 +1,6 @@
+1.0.15	2026-12-25
+  - The source and detector labels inside the 8 SNIRF files are now stored without compression, so that the identifier screen can read the files completely. Every value in the files is unchanged.
+
 1.0.14	2026-12-25
   - Task label changed from 'unknown' to 'podcastlistening' in file names and sidecars, following the source README and the paper.
   - Manufacturer, ManufacturersModelName and TaskDescription added to the recording sidecars from the paper.

@@ -37,6 +37,7 @@ Each recording has 60 events: 28 clip starts ("Device 1: S - Start (12130)"), 28
 
 - Signals, time vector and probe were copied unchanged from the 8 raw SNIRF files of the source. Nothing was filtered, resampled, cropped or rescaled.
 - Only the metadata tags of the SNIRF files were rewritten: the subject identifier is the BIDS label and the measurement date is reduced to 1 January of the recording year. The device, export, recording-software and study tags were dropped; units and the time of day were kept.
+- The source and detector labels are stored without compression; their values are unchanged.
 - The source stores a flat 2-D probe layout. optodes.tsv gives x and y of that layout, with z as n/a; these are not anatomical positions.
 
 ## Not included
