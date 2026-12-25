@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "fNIRS Hackathon Data (osf:vsb8h)",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset from a podcast-listening experiment in which participants listened to dialogue clips. The data are continuous-wave recordings at 760 and 850 nm from 8 participants, sampled at 100 Hz and including short-separation channels. They are converted to BIDS-NIRS (SNIRF format) from the original OSF release, and can be used to study neural speech processing with fNIRS.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 10 sources and 8 detectors at 100 Hz, including short-separation channels. The source README describes 16 channels (including 2 short-separation channels) and the OSF record states 14 source-detector pairs, but the converted files contain 18 source-detector pairs (36 channels across the two wavelengths). The data are kept as released. Participants listened to podcast dialogue clips. The files are stored as raw CW intensity in SNIRF.",
+  "description": "Hyperscanning functional near-infrared spectroscopy (fNIRS) recordings from eight people who sat together and listened to 28 podcast dialogue clips, with all participants recorded simultaneously. Data were acquired at the 1st CNSP Hackathon in Maastricht and converted to BIDS-NIRS (SNIRF). Raw continuous-wave intensity at 760 and 850 nm was recorded over frontal and temporal regions, including short-separation channels.",
+  "methods_description": "Recordings used Artinis Brite Ultra systems with Brite MKII devices, 10 sources and 8 detectors per person, giving 18 source-detector pairs (16 long, 2 short separation) at 760 and 850 nm and 100 Hz. Participants listened to 28 podcast clips through loudspeakers in a random order and rated their interest after each clip. Triggers were sent manually by button press.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,16 +38,16 @@
       "term": "near-infrared spectroscopy"
     },
     {
-      "term": "speech processing"
+      "term": "hyperscanning"
     },
     {
-      "term": "podcast listening"
+      "term": "speech listening"
+    },
+    {
+      "term": "podcast dialogue"
     },
     {
       "term": "temporal response function"
-    },
-    {
-      "term": "short-separation channels"
     }
   ],
   "related_identifiers": [
@@ -73,7 +73,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.22 GB (44 files)"
+    "724 MB (25 files)"
   ],
   "formats": [
     ".html",
@@ -83,5 +83,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "048cec0b3cfb25d9555f0eb4e5bd2e4dcba6324ad7f01685fc6fdc894b04ad77"
+  "source_hash": "4997d854ecfefdda0b277015e36f3966da4ca1f5aa90ce0acbdfbcfdc8d13325"
 }
