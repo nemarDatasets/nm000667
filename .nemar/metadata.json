@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "fNIRS Hackathon Data (osf:vsb8h)",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset recorded while participants listened to podcast dialogue clips. It comprises raw continuous-wave recordings from 8 participants at 760 and 850 nm, sampled at 100 Hz, and includes short-separation channels. The data were converted to BIDS-NIRS (SNIRF format) from the original OSF release in Neural Decoding (CND) format.",
-  "methods_description": "Continuous-wave fNIRS recorded at 760 and 850 nm with 10 sources and 8 detectors, including short-separation channels, sampled at 100 Hz. Participants listened to podcast dialogue clips in about 28 trials of roughly 2 minutes each, with rest periods between trials.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset from a podcast-listening experiment in which participants listened to dialogue clips. The data are continuous-wave recordings at 760 and 850 nm from 8 participants, sampled at 100 Hz and including short-separation channels. They are converted to BIDS-NIRS (SNIRF format) from the original OSF release, and can be used to study neural speech processing with fNIRS.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with 10 sources and 8 detectors at 100 Hz, including short-separation channels. The source README describes 16 channels (including 2 short-separation channels) and the OSF record states 14 source-detector pairs, but the converted files contain 18 source-detector pairs (36 channels across the two wavelengths). The data are kept as released. Participants listened to podcast dialogue clips. The files are stored as raw CW intensity in SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,9 +35,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "speech processing"
@@ -49,7 +47,7 @@
       "term": "temporal response function"
     },
     {
-      "term": "auditory perception"
+      "term": "short-separation channels"
     }
   ],
   "related_identifiers": [
@@ -80,12 +78,10 @@
   "formats": [
     ".html",
     ".json",
-    ".mat",
     ".md",
     ".snirf",
     ".tsv",
-    ".txt",
     ".yml"
   ],
-  "source_hash": "02b4b03af43fa79760ebc34241d8a954516640b1a701f4ebbd98e7c64b03aa0c"
+  "source_hash": "048cec0b3cfb25d9555f0eb4e5bd2e4dcba6324ad7f01685fc6fdc894b04ad77"
 }
