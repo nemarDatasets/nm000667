@@ -25,8 +25,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite Jaimy Hannah, Giovanni M. Di Liberto. \"fNIRS Hackathon Data\". https://osf.io/vsb8h, and this NEMAR deposit.",
-  "Version": "1.0.13",
+  "Version": "1.0.14",
   "EthicsApprovals": [
-    "School of Computer Science and Statistics Research Ethics Committee at the University of Dublin, Trinity College (application code 4739)"
+    "The study was approved by the School of Computer Science and Statistics Research Ethics Committee at the University of Dublin, Trinity College, and all participants provided written informed consent."
   ]
 }

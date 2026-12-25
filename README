@@ -1,91 +1,56 @@
-# fNIRS Hackathon Data
+# fNIRS Hackathon Data (osf:vsb8h)
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+BIDS-NIRS conversion (SNIRF) of the raw functional near-infrared spectroscopy recordings in "fNIRS Hackathon Data" by Jaimy Hannah and Giovanni M. Di Liberto. Eight people sat together and listened to podcast dialogue clips while fNIRS was recorded from all of them at the same time.
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+## Overview
 
-## Original description (repository metadata, shortened)
-
-Data from the fNIRS podcast listening experiment in CND
-
-
-## Citation and contact
-
-Jaimy Hannah, Giovanni M. Di Liberto. "fNIRS Hackathon Data". https://osf.io/vsb8h. This deposit is a signal-identical BIDS conversion of that release.
+- 8 participants, 1 recording each, 8 SNIRF recordings, 9.914 h in total (about 74 minutes per participant).
+- Raw continuous-wave light intensity at 760 and 850 nm, 100 Hz.
+- 18 source-detector pairs (16 long-separation and 2 short-separation), 2 wavelengths: 36 channels per recording.
 
 ## Source
 
-- Repository: osf (osf:vsb8h)
+- Repository: OSF project vsb8h, version 1 (14 April 2026, as stated in the source README)
 - URL: https://osf.io/vsb8h
-- Creators (repository metadata): Jaimy Hannah; Giovanni M. Di Liberto
-- Publication year: 2026
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- DOI: the OSF project has no DOI of its own; the URL above is its identifier.
+- Creators: Jaimy Hannah; Giovanni M. Di Liberto
+- Licence stated by the source: CC-BY-4.0
+- Paper describing the experiment: Wilroth et al. (2026), "Investigating neural speech processing with functional near infrared spectroscopy: considerations for temporal response functions", bioRxiv, https://doi.org/10.64898/2026.03.20.713212
 
+## Task
 
-## Licence and ethics status (2026-12-01)
-
-- Ethics approvals recorded in dataset_description.json: School of Computer Science and Statistics Research Ethics Committee at the University of Dublin, Trinity College (application code 4739).
-
-
-## At a glance
-
-- 8 participant(s); 16 SNIRF recording(s); task(s): unknown; sampling 100.0 Hz (conversion is signal-identical; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 8 of 8 selected (snirf files in the release); subjects: 8; total duration: 9.914 h.
-- fNIRS recording files found by the census, by format: {'snirf': 8}. Only the snirf files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 10}. They stay available from the source repository.
-- Tasks (BIDS task labels): unknown.
-- Wavelengths (census, nm): 760; 850.
-- Signal type (census): raw CW intensity (SNIRF dataType 1).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 288}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+The label `task-podcastlistening` stands for the podcast listening experiment described in the source README and the paper. The experiment took place at the 1st CNSP Hackathon in Maastricht, the Netherlands. The 28 clips were presented through loudspeakers in one session, in a pre-determined random order, each followed by a short break in which participants rated their interest in the dialogue. The original audio is available from the authors on request and is not included.
 
 ## Participants
 
-- participants.tsv lists the 8 converted subjects. The release has no per-subject demographic table, so only participant_id is given.
+participants.tsv lists the 8 participants by the code used in the source release. The release has no per-participant table. The paper reports the group only: four female and four male, 25 to 43 years of age (mean 30.63).
 
-## Conversion
+## Recording
 
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 8 of 8 converted files open with mne.io.read_raw_snirf (MNE-Python).
-
-## Optode positions
-
-- The source files store a flat 2-D probe layout (z = 0 or 2-D arrays only). optodes.tsv gives x, y of that layout with z n/a; these are layout coordinates, not anatomical positions.
-- Census position class: (c) 2D layout only.
+Brite Ultra System with Brite MKII devices (Artinis Medical Systems), 10 sources and 8 detectors per person, over frontal and temporal regions. The paper gives 16 long-separation and two short-separation channels, which matches the 18 pairs in the files. The source README instead counts 16 channels including the 2 short-separation ones.
 
 ## Events
 
-- 480 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- Condition labels found by the census: R - test; Q - rest end; Device 1: S - Start (12130); Device 1: E - End (12130); R - Rest; Q - End of Rest.
+Each recording has 60 events: 28 clip starts ("Device 1: S - Start (12130)"), 28 clip ends ("Device 1: E - End (12130)") and four rest markers ("R - Rest", "Q - End of Rest", "R - test", "Q - rest end"), 480 events in all. `trial_type` is the stimulus name stored in the source file. The paper notes that triggers were sent by hand with button presses, so event times are not precise to the sample. The release does not say which clip was played in which trial of the raw files.
 
-## Known gaps
+## Conversion
 
-- no associated paper identified.
+- Signals, time vector and probe were copied unchanged from the 8 raw SNIRF files of the source. Nothing was filtered, resampled, cropped or rescaled.
+- Only the metadata tags of the SNIRF files were rewritten: the subject identifier is the BIDS label and the measurement date is reduced to 1 January of the recording year.
+- The source stores a flat 2-D probe layout. optodes.tsv gives x and y of that layout, with z as n/a; these are not anatomical positions.
 
-## Source data, code and quality checks (version 1.0.1)
+## Not included
 
-- sourcedata/osf_vsb8h/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+The source also holds 10 MATLAB files: 8 with preprocessed fNIRS at 25 Hz (one per participant) and 2 with stimulus features. They are not needed to use the raw recordings and are not part of this copy. They remain available, with the original SNIRF files, at https://osf.io/vsb8h.
 
-## Paper and verification
+## Quality report
 
-- Repository record: https://api.osf.io/v2/nodes/vsb8h/
-- Association with this dataset: no-paper (data statement: OSF vsb8h 'fNIRS Hackathon Data': podcast-listening fNIRS experiment (CND format), README by Jaimy Hannah, paper 'Wilroth et al. 2026, submitted [...]; N: not stated (dataSub1 ... dataSubN) / deposit 8 sub-* folders, 8 snirf; task: listening to podcast dialogue clips, 28 trials of about 2 min / deposit TaskName unknown; device: 16 channels including 2 short-separation channels; CND copies saved at 25 Hz / deposit snirf at 100 Hz; 10 sources, 8 detectors, 18 pairs; 760/850; shor [...]; authors: Wilroth, Sotero, Tafakkor, Mesquita, Ip, Lau, Hannah & Di Liberto (2026, submitted) / deposit Authors: Jaimy Hannah; Giovanni M. Di Liberto).
-- Checked against this deposit at commit 12ca29157e9b (match in conversion pipeline; every fact with deposit value, paper value, verdict, quote and source/page in conversion pipeline).
-- No copy of the repository record in this deposit: the licence of the available copy (repository metadata) does not allow redistribution; citation and short quotes only.
-- Agrees (0): none of the checked facts.
-- Filled in from the repository record (0): no BIDS metadata field.
-- Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (2): device.short_separation (yes); device.n_short (2).
-- Disagrees (1): placement.n_channels: deposit 18, repository record 14. The data were kept; see Known issues.
+derivatives/neuralreport/ holds an automatic quality summary of the recordings.
 
-## Known issues
+## Ethics
 
-- Paper/report check, placement.n_channels: the repository record states 14 (attached document PodcastListeningfNIRS/README_fNIRS.txt > README_fNIRS.txt, paragraph 14); the deposited data show 18 (match note: 16 channels in total including 2 short-separation channels; deposit files have 18 source-detector pairs). The data were kept as released (raw data are the reference).
+From the paper: "The study was approved by the School of Computer Science and Statistics Research Ethics Committee at the University of Dublin, Trinity College, and all participants provided written informed consent."
 
-## Channel Count
-- 36 channels per recording.
+## Licence and citation
 
+CC-BY-4.0, as in the source; see LICENSE. Please cite Jaimy Hannah and Giovanni M. Di Liberto, "fNIRS Hackathon Data", https://osf.io/vsb8h, and the paper above.

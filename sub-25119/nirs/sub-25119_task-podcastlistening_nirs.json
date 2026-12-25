@@ -1,0 +1,12 @@
+{
+  "TaskName": "podcastlistening",
+  "TaskDescription": "Eight participants listened simultaneously to 28 podcast dialogue clips played through loudspeakers (hyperscanning session), rating their interest in the dialogue after each clip.",
+  "Manufacturer": "Artinis Medical Systems",
+  "ManufacturersModelName": "Brite MKII",
+  "SamplingFrequency": 100.0,
+  "NIRSChannelCount": 36,
+  "NIRSSourceOptodeCount": 10,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 4461.38,
+  "RecordingType": "continuous"
+}
