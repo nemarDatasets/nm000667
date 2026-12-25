@@ -4,6 +4,7 @@
   - EthicsApprovals set to the exact sentence of the paper; the application code, which the paper does not give, was removed.
   - README rewritten to describe the current files only: the original MATLAB and SNIRF source files are not included and stay available at the source.
   - README: channel-count discrepancy resolved with the paper (16 long-separation and 2 short-separation channels, 18 pairs).
+  - Quality report in derivatives/neuralreport/ regenerated from all 8 recordings.
   - No signal, time vector, channel table or event table was changed.
 
 1.0.13	2026-12-11
@@ -62,7 +63,7 @@
   - README Known issues: 1 disagreement(s) between the repository record and the data recorded; the data were kept.
 
 1.0.1	2026-11-05
-  - sourcedata/ added: the original release files exactly as downloaded (19 files, 548,236,128 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+  - sourcedata/ added: the original release files exactly as downloaded (19 files, 548,236,128 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (all since removed).
   - code/ added: converter snapshot 4efc8a880f, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - Quality-control summary added: unit check OK; channel layout consistent; 1 outlier recording.
   - Example analysis pipeline added (no longer part of this copy).
