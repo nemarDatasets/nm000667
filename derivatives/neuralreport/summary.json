@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-25T23:17:52+00:00",
+  "generated_at": "2026-12-25T23:49:56+00:00",
   "dataset_id": "nm000667",
   "dataset_title": "fNIRS Hackathon Data (osf:vsb8h)",
   "modality": "fnirs",
@@ -207,7 +207,7 @@
       "study": "BidsFnirs",
       "task": "Other",
       "device": "fNIRS",
-      "report": "bidsfnirs/bidsfnirs_light_20261225T231730Z_validation.html",
+      "report": "bidsfnirs/bidsfnirs_light_20261225T234950Z_validation.html",
       "snapshot_key": "bidsfnirs_light",
       "figures": {},
       "primary": null,
@@ -225,36 +225,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "475ed566d4000a53",
+      "cache_root": "bd62bd41fb0b7b41",
       "complete": true
     },
-    "generated_at": "2026-12-25T23:17:30+00:00",
-    "invocation_id": "2613e0e011bb49c0904856f2a8bb61ab",
+    "generated_at": "2026-12-25T23:49:50+00:00",
+    "invocation_id": "8d02d8cae27e410289c1ebee27007a70",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00036816298961639404,
-        "overview": 0.00102996826171875,
-        "data_volume": 0.002301439642906189,
-        "study_overview": 8.404954373836517,
-        "sensor3d": 0.0003291517496109009,
-        "events": 0.011455699801445007,
-        "evoked": 6.943941116333008e-06,
-        "decoding": 2.8014183044433594e-06,
-        "drop_grid": 4.9173831939697266e-06,
-        "encoding": 4.9173831939697266e-06,
-        "connectivity": 4.038214683532715e-06,
-        "config": 0.33661414682865143,
-        "runtime": 0.00021913647651672363
+        "verdict": 0.00030313432216644287,
+        "overview": 0.0006353706121444702,
+        "data_volume": 0.0016159117221832275,
+        "study_overview": 0.25557543337345123,
+        "sensor3d": 0.00014315545558929443,
+        "events": 0.006056442856788635,
+        "evoked": 3.635883331298828e-06,
+        "decoding": 1.6391277313232422e-06,
+        "drop_grid": 3.3080577850341797e-06,
+        "encoding": 3.0100345611572266e-06,
+        "connectivity": 2.6226043701171875e-06,
+        "config": 0.004658207297325134,
+        "runtime": 0.00012038648128509521
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-25T23:17:30+00:00",
+      "recorded_at": "2026-12-25T23:49:50+00:00",
       "context": {
         "study": "BidsFnirs",
         "task": null,
@@ -262,19 +262,19 @@
         "cluster": "inline",
         "analysis": "77cf1e970aef43f976c35967c7c34b281ebb4adf1d9ff4cf2a113f71960fecb5"
       },
-      "total_s": 15.418605223298073,
-      "accounted_s": 9.594057962298393,
-      "overhead_s": 5.82454726099968,
+      "total_s": 0.684954047203064,
+      "accounted_s": 0.5759139806032181,
+      "overhead_s": 0.10904006659984589,
       "phases": {
-        "events loading (Study.run)": 0.3260931819677353,
-        "events url map": 0.008665844798088074,
-        "figures build": 0.001461416482925415,
-        "verdict": 0.0003451704978942871,
-        "report + figures": 9.25749234855175
+        "events loading (Study.run)": 0.24449729919433594,
+        "events url map": 0.005500912666320801,
+        "figures build": 0.0009373277425765991,
+        "verdict": 0.00020176172256469727,
+        "report + figures": 0.32477667927742004
       },
       "steps": {}
     },
-    "single_file_report": "bidsfnirs/bidsfnirs_light_20261225T231730Z_validation.single.html"
+    "single_file_report": "bidsfnirs/bidsfnirs_light_20261225T234950Z_validation.single.html"
   },
   "failures": []
 }
