@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS Hackathon Data (osf:vsb8h)",
-  "description": "Hyperscanning functional near-infrared spectroscopy (fNIRS) recordings from eight participants who listened together to 28 podcast dialogue clips, recorded at the 1st CNSP Hackathon in Maastricht. The dataset provides raw continuous-wave intensity recordings at 760 and 850 nm in SNIRF format, converted to BIDS-NIRS. Each recording includes 16 long-separation and 2 short-separation channels over frontal and temporal regions, plus event markers for clip onsets and offsets.",
-  "methods_description": "Eight participants sat together and listened to 28 podcast dialogue clips played through loudspeakers in a pre-determined random order. After each clip they rated their interest in the dialogue. fNIRS was recorded simultaneously from all participants with Brite Ultra systems (Brite MKII devices, Artinis Medical Systems) at 100 Hz. Each person wore 10 sources and 8 detectors over frontal and temporal regions. Triggers were sent manually by button press.",
+  "title": "fNIRS Hackathon Data",
+  "description": "Raw continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from eight participants who sat together and listened to 28 podcast dialogue clips while being recorded simultaneously. Data were collected at the 1st CNSP Hackathon in Maastricht with Artinis Brite devices over frontal and temporal regions, and are converted to BIDS-NIRS (SNIRF). The dataset supports work on neural speech processing and temporal response functions with fNIRS.",
+  "methods_description": "Brite Ultra System with Brite MKII devices (Artinis Medical Systems), 10 sources and 8 detectors per person, giving 16 long-separation and 2 short-separation channels at 760 and 850 nm, sampled at 100 Hz. Participants listened to 28 podcast clips through loudspeakers in a pre-determined random order, rating their interest after each clip. Triggers were sent manually by button press.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,16 +42,17 @@
       "term": "speech listening"
     },
     {
-      "term": "speech perception"
+      "term": "Speech Perception",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "temporal response function"
     },
     {
       "term": "hyperscanning"
     },
     {
-      "term": "podcast dialogue"
-    },
-    {
-      "term": "temporal response function"
+      "term": "podcast"
     }
   ],
   "related_identifiers": [
@@ -87,5 +88,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0fbec175f866980deffd151950e89780b15c97a99d33e31c2c22178995813650"
+  "source_hash": "5f69e3042a8da77bee8421a96fd29ee31c65e23f844bb1bc67e9240a73353e54"
 }
