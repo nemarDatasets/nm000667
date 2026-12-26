@@ -1,3 +1,7 @@
+1.0.17	2026-12-26
+  - Name and README title are the exact source title followed by its OSF identifier, "fNIRS Hackathon Data (osf:vsb8h)"; the bare title used in 1.0.16 is shorter than the minimum title length.
+  - No recording, channel or event file changed.
+
 1.0.16	2026-12-26
   - Name and README title set to the exact title of the source OSF project, "fNIRS Hackathon Data".
   - Dataset title updated in the quality report summary. No recording, channel or event file changed.

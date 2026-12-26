@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `fNIRS Hackathon Data`.
+Automated signal quality and feasibility summary for `fNIRS Hackathon Data (osf:vsb8h)`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS

@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-25T23:49:56+00:00",
   "dataset_id": "nm000667",
-  "dataset_title": "fNIRS Hackathon Data",
+  "dataset_title": "fNIRS Hackathon Data (osf:vsb8h)",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
   "tier": "light",
