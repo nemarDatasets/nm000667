@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS Hackathon Data (osf:vsb8h)",
-  "description": "Hyperscanning functional near-infrared spectroscopy (fNIRS) recordings from eight people who sat together and listened to 28 podcast dialogue clips, recorded simultaneously at the 1st CNSP Hackathon in Maastricht. Raw continuous-wave intensity data at 760 and 850 nm (100 Hz) were collected over frontal and temporal regions, including short-separation channels. The data are converted to BIDS-NIRS (SNIRF) format and support research on neural speech processing and temporal response functions.",
-  "methods_description": "Recordings used Brite MKII devices in a Brite Ultra System (Artinis Medical Systems), with 10 sources and 8 detectors per participant (16 long-separation and 2 short-separation channels) over frontal and temporal regions. Participants listened to 28 podcast dialogue clips through loudspeakers in a random order and rated their interest after each clip. Triggers were sent manually by button press.",
+  "title": "fNIRS Hackathon Data (podcast dialogue listening, 8 adults)",
+  "description": "Raw continuous-wave fNIRS recordings (SNIRF, BIDS-NIRS) from eight adults who listened together to 28 podcast dialogue clips at the 1st CNSP Hackathon in Maastricht. Each participant has about 74 minutes of data at 760 and 850 nm, recorded with 16 long-separation and 2 short-separation source-detector pairs over frontal and temporal regions. The dataset supports research on neural speech processing and temporal response functions with fNIRS.",
+  "methods_description": "Recordings used a Brite Ultra System with Brite MKII devices (Artinis Medical Systems), with 10 sources and 8 detectors per person, sampled at 100 Hz. Participants listened to 28 clips played through loudspeakers in a pre-determined random order and rated their interest after each clip. Event triggers were sent manually by button press.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,21 +36,22 @@
     },
     {
       "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "speech processing"
+      "term": "speech listening"
+    },
+    {
+      "term": "podcast dialogue"
     },
     {
       "term": "temporal response function"
     },
     {
-      "term": "naturalistic listening"
+      "term": "hyperscanning"
     },
     {
-      "term": "hyperscanning"
+      "term": "auditory perception"
     }
   ],
   "related_identifiers": [
@@ -76,7 +77,7 @@
     "nirs"
   ],
   "sizes": [
-    "965 MB (33 files)"
+    "241 MB (9 files)"
   ],
   "formats": [
     ".html",
@@ -86,5 +87,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "964b6a45888b25d2115715d7406ad72352d1122dca409213661fe5932f151af7"
+  "source_hash": "0ba8fc8abab6b0aa33f306f32faf9f4789a634ab795a627a47a5e5f09b4a8bb0"
 }
