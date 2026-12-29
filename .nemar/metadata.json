@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS Hackathon Data (podcast dialogue listening, 8 adults)",
-  "description": "Raw continuous-wave fNIRS recordings (SNIRF, BIDS-NIRS) from eight adults who listened together to 28 podcast dialogue clips at the 1st CNSP Hackathon in Maastricht. Each participant has about 74 minutes of data at 760 and 850 nm, recorded with 16 long-separation and 2 short-separation source-detector pairs over frontal and temporal regions. The dataset supports research on neural speech processing and temporal response functions with fNIRS.",
-  "methods_description": "Recordings used a Brite Ultra System with Brite MKII devices (Artinis Medical Systems), with 10 sources and 8 detectors per person, sampled at 100 Hz. Participants listened to 28 clips played through loudspeakers in a pre-determined random order and rated their interest after each clip. Event triggers were sent manually by button press.",
+  "description": "Hyperscanning functional near-infrared spectroscopy (fNIRS) recordings from eight adults who listened together to 28 podcast dialogue clips while signals were acquired simultaneously from all participants. Raw continuous-wave intensity at 760 and 850 nm was recorded over frontal and temporal regions, with 16 long and 2 short source-detector channels per person. The data were recorded at the 1st CNSP Hackathon in Maastricht and converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Recordings used a Brite Ultra System with Brite MKII devices (Artinis Medical Systems), with 10 sources and 8 detectors per person, sampled at 100 Hz. Clips were played through loudspeakers in a pre-determined random order, each followed by a short break in which participants rated their interest in the dialogue. Triggers were sent manually by button press.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,8 +35,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
+      "term": "Near-infrared spectroscopy"
     },
     {
       "term": "speech listening"
@@ -45,13 +44,7 @@
       "term": "podcast dialogue"
     },
     {
-      "term": "temporal response function"
-    },
-    {
       "term": "hyperscanning"
-    },
-    {
-      "term": "auditory perception"
     }
   ],
   "related_identifiers": [
@@ -87,5 +80,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0ba8fc8abab6b0aa33f306f32faf9f4789a634ab795a627a47a5e5f09b4a8bb0"
+  "source_hash": "f264aa29d1e0fd4f0a94c599ececf5955cd108547b5f6ee08fcf3024bb5ffc52"
 }
