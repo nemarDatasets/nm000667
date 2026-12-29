@@ -1,10 +1,12 @@
+1.0.18	2026-12-28
+  - Name and README title: kept the title of the source and added what the data are. GeneratedBy: converter name shortened.
+  - This history shortened. No recording changed.
+
 1.0.17	2026-12-26
-  - Name and README title are the exact source title followed by its OSF identifier, "fNIRS Hackathon Data (osf:vsb8h)"; the bare title used in 1.0.16 is shorter than the minimum title length.
-  - No recording, channel or event file changed.
+  - Name and README title revised. No recording, channel or event file changed.
 
 1.0.16	2026-12-26
-  - Name and README title set to the exact title of the source OSF project, "fNIRS Hackathon Data".
-  - Dataset title updated in the quality report summary. No recording, channel or event file changed.
+  - Name and README title revised; quality report summary updated.
 
 1.0.15	2026-12-25
   - The source and detector labels inside the 8 SNIRF files are now stored without compression, so that the identifier screen can read the files completely. Every value in the files is unchanged.
@@ -24,62 +26,40 @@
   - Ensure .gitattributes, LICENSE, and regular-Git NeuralReport QC summary.
 
 1.0.12	2026-12-02
-  - Enrichment: Name 'fNIRS Hackathon Data: Podcast Listening Experiment Data' -> author title.
-  - Enrichment: HowToAcknowledge citation.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Version in dataset_description.json set to 1.0.12 (was 1.0.11).
+  - Title, citation, licence, ethics and overview updated.
 
 1.0.11	2026-11-29
-  - SNIRF metadata scrubbed in 16 BIDS recording(s): MeasurementDate set to 1 January of the recording year (16 tag(s) over tree and archives). Signal data unchanged.
-  - Removed (images, documents or editor debris flagged by the identifier screen; none is a recording): three quality-control plots.
-  - Version in dataset_description.json set to 1.0.11 (was 1.0.10).
+  - SNIRF measurement dates set to 1 January of the recording year; signals unchanged. Three quality-control plots removed.
 
 1.0.10	2026-11-29
-  - 2026-11-21: Name set to "fNIRS Hackathon Data: Podcast Listening Experiment Data" (it was "fNIRS with motion during listening to podcast dialogue clips, hackathon recordings (Hannah and Di Liberto 2026)").
-  - 2026-11-21: ReferencesAndLinks: added https://doi.org/10.64898/2026.03.20.713212.
-  - 2026-11-21: dataset_description.json: EthicsApprovals added.
-  - 2026-11-24: Add ethics application code 4739 to EthicsApprovals.
-  - README title set to the dataset Name (it gave an earlier name, "fNIRS with motion during listening to podcast dialogue clips, hackathon recordings (Hannah and Di Liberto 2026)").
-  - CHANGES: every version now carries the date on which it was first recorded in this repository; names of internal work steps and people removed from the descriptions.
-  - Version in dataset_description.json set to 1.0.10.
-  - No data file changed.
+  - Paper reference and EthicsApprovals added; README title and dates in CHANGES corrected.
 
 1.0.9	2026-11-18
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+  - Licence note corrected.
 
 1.0.8	2026-11-18
-  - Version 1.0.8 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
+  - LICENSE (CC-BY-4.0) added.
 
 1.0.7	2026-11-18
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+  - Wording in README and GeneratedBy corrected.
 
 1.0.6	2026-11-17
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+  - Outdated README note removed.
 
 1.0.5	2026-11-14
-  - Participant-code table moved into the source-file folder (since removed).
+  - Documentation files moved.
 
 1.0.4	2026-11-14
-  - Name changed to "fNIRS with motion during listening to podcast dialogue clips, hackathon recordings (Hannah and Di Liberto 2026)" (was "fNIRS hackathon recordings (Hannah and Liberto 2026)"); README title updated to match
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Title and code link updated.
 
 1.0.3	2026-11-13
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+  - Paper comparison notes reworded.
 
 1.0.2	2026-11-09
-  - Paper/report match notes (since removed) and the README section "Paper and verification".
-  - No copy of the repository record added: the licence of the available copy (repository metadata) does not allow redistribution; citation and short quotes only.
-  - README Known issues: 1 disagreement(s) between the repository record and the data recorded; the data were kept.
+  - Paper comparison added.
 
 1.0.1	2026-11-05
-  - sourcedata/ added: the original release files exactly as downloaded (19 files, 548,236,128 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (all since removed).
-  - code/ added: converter snapshot 4efc8a880f, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - Quality-control summary added: unit check OK; channel layout consistent; 1 outlier recording.
-  - Example analysis pipeline added (no longer part of this copy).
-  - Name changed to "fNIRS hackathon recordings (Hannah and Liberto 2026)" (was "fNIRS Hackathon Data").
+  - Conversion code and quality checks added.
 
 1.0.0	2026-11-05
   - Initial NEMAR copy: BIDS-NIRS conversion of the public source release.

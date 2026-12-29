@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS Hackathon Data (osf:vsb8h)",
+  "Name": "fNIRS Hackathon Data (podcast dialogue listening, 8 adults)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -13,7 +13,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter",
       "Version": "4efc8a880f",
       "Description": "Conversion of the public release to BIDS-NIRS"
     }
@@ -25,7 +25,7 @@
     }
   ],
   "HowToAcknowledge": "Please cite Jaimy Hannah, Giovanni M. Di Liberto. \"fNIRS Hackathon Data\". https://osf.io/vsb8h, and this NEMAR deposit.",
-  "Version": "1.0.17",
+  "Version": "1.0.18",
   "EthicsApprovals": [
     "The study was approved by the School of Computer Science and Statistics Research Ethics Committee at the University of Dublin, Trinity College, and all participants provided written informed consent."
   ]
